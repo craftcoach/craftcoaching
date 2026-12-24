@@ -886,7 +886,7 @@ function closeNav(){
         <h4 style="font-family:'Noto Sans KR',sans-serif;font-weight:700;font-size:18px;color:var(--green);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--gold);display:inline-block;">방송</h4>
 
         <!-- TV 방송 박스 (tbn과 동일 디자인) -->
-        <div style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
+        <div class="media-card" style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
           <div style="flex-shrink:0;min-width:130px;">
             <div style="font-family:'Josefin Sans',sans-serif;font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:8px;">TV Broadcasting</div>
             <div style="font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:700;color:#EAE0D0;">TV 방송</div>
@@ -904,7 +904,7 @@ function closeNav(){
         </div>
 
         <!-- tbn 강원교통방송 -->
-        <div style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
+        <div class="media-card" style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
           <div style="flex-shrink:0;min-width:150px;">
             <div style="font-family:'Josefin Sans',sans-serif;font-size:9px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:8px;">Radio Broadcasting</div>
             <div style="font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:700;color:#EAE0D0;">tbn 강원교통방송</div>
@@ -913,82 +913,88 @@ function closeNav(){
           <!-- 회차 나열 -->
           <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:0;">
 
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">1회 (2025.11.10) — <strong>잡 크래프팅과 코칭 개념소개</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_1_251110.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">2회 (2025.12.08) — <strong>잡 크래프팅이란?</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_2_251208.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">3회 (2026.01.12) — <strong>잡 크래프팅의 실천</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_3_260112.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">4회 (2026.02.09) — <strong>잡 크래프팅과 회사의 지원</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_4_260209.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">5회 (2026.03.09) — <strong>워크 인게이지먼트</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_5_260309.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">6회 (2026.04.20) — <strong>번아웃이란?</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_6_260420.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">7회 (2026.05.18) — <strong>번아웃의 원인</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_7_260518.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">8회 (2026.06.15) — <strong>번아웃과 잡 크래프팅 1</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_8_260615.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">9회 (2026.07.20) — <strong>번아웃과 잡 크래프팅 2</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_9_260720.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">10회 (2026.08.17) — <strong>팀 크래프팅 1</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_10_260817.MP3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">11회 (2026.09.21) — <strong>팀 크래프팅 2</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_11_260921.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">12회 (2026.10.19) — <strong>스스로 해 보는 팀 크래프팅 코칭</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_12_261019.mp3" type="audio/mpeg">
             </audio>
           </div>
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">13회 (2026.11.16) — <strong>LMX와 잡 크래프팅</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/tbn_13_261116.mp3" type="audio/mpeg">
+            </audio>
+          </div>
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+            <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">14회 (2026.12.21) — <strong>잡 크래프팅 기반 새해 계획 세우기</strong></div>
+            <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
+              <source src="audio/tbn_14_261221.mp3" type="audio/mpeg">
             </audio>
           </div>
           </div>
@@ -996,13 +1002,13 @@ function closeNav(){
       </div>
 
       <!-- YTN 라디오 -->
-      <div style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
+      <div class="media-card" style="margin-bottom:24px;padding:20px 24px;background:rgba(27,58,42,0.65);border-left:3px solid var(--gold);display:flex;gap:24px;align-items:flex-start;">
         <div style="flex-shrink:0;min-width:150px;">
           <div style="font-family:'Josefin Sans',sans-serif;font-size:10px;letter-spacing:2px;color:rgba(184,147,90,0.7);text-transform:uppercase;margin-bottom:6px;">Radio Broadcasting</div>
           <div style="font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:700;color:#EAE0D0;">YTN 라디오</div>
         </div>
         <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:0;">
-          <div style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="audio-row" style="display:flex;align-items:center;padding:4px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
             <div style="width:65%;font-size:12px;color:#EAE0D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:12px;">(2026.11, 매일 3회 방송) — <strong>노사발전재단 캠패인</strong></div>
             <audio controls controlslist="nodownload" preload="metadata" style="width:35%;height:28px;accent-color:#B8935A;">
               <source src="audio/ytn_nosa_261108.mp3" type="audio/mpeg">
@@ -1093,6 +1099,14 @@ function closeNav(){
   .hero-title-sub { font-size:22px !important; }
   .section-title, .section-title-light { font-size:20px !important; }
   .section-inner { padding:32px 14px !important; }
+}
+/* 휴대폰: 방송 목록 제목과 재생기를 위아래로 배치 */
+@media (max-width:768px) {
+  .media-card { flex-direction:column !important; gap:14px !important; padding:18px 16px !important; }
+  .media-card > div { width:100% !important; flex:none !important; }
+  .audio-row { flex-direction:column !important; align-items:stretch !important; gap:8px; padding:12px 0 !important; }
+  .audio-row > div { width:100% !important; font-size:14px !important; line-height:1.5; white-space:normal !important; overflow:visible !important; padding-right:0 !important; word-break:keep-all; }
+  .audio-row > audio { width:100% !important; height:40px !important; }
 }
 </style>
 
