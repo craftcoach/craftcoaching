@@ -1021,63 +1021,71 @@ a.mob-sec-title.mob-direct:active { color:#C9A870; }
       </div>
     </li>
   </ul>
-  <button class="nav-hamburger" id="navBtn" onclick="toggleNav()" aria-label="메뉴열기">
-    <span class="nav-ham-line"></span>
-    <span class="nav-ham-line"></span>
-    <span class="nav-ham-line"></span>
-  </button>
   <a href="contact.html" class="nav-cta">상담 문의</a>
+  <button type="button" class="cm-btn" id="cmBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="cmMenu"><span></span><span></span><span></span></button>
 </nav>
-<!-- ── 모바일 오버레이 메뉴 ── -->
-<div class="nav-overlay" id="navOverlay">
-  <details class="mob-accordion" data-key="company">
-    <summary class="mob-sec-title">회사 소개<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="company_ceo.html" onclick="closeNav()">CEO Message</a>
-    <a class="mob-sub-link" href="company_philosophy.html" onclick="closeNav()">회사 철학</a>
-    <a class="mob-sub-link" href="company_brand.html" onclick="closeNav()">브랜드 스토리</a>
-    <a class="mob-sub-link" href="company_vision.html" onclick="closeNav()">비전 &amp; 미션</a>
-  </details>
-
-  <details class="mob-accordion" data-key="jc">
-    <summary class="mob-sec-title">잡 크래프팅<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="jc_intro.html" onclick="closeNav()">잡 크래프팅이란</a>
-    <a class="mob-sub-link" href="jc_coaching.html" onclick="closeNav()">코칭 프로그램</a>
-    <a class="mob-sub-link" href="jc_book.html" onclick="closeNav()">저서</a>
-  </details>
-
-  <details class="mob-accordion" data-key="business">
-    <summary class="mob-sec-title">비즈니스 코칭<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="business_intro.html" onclick="closeNav()">비즈니스 코칭이란</a>
-    <a class="mob-sub-link" href="business_fields.html" onclick="closeNav()">코칭 분야</a>
-  </details>
-
-  <details class="mob-accordion" data-key="life">
-    <summary class="mob-sec-title">라이프 코칭<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="life_intro.html" onclick="closeNav()">라이프 코칭이란</a>
-    <a class="mob-sub-link" href="life_fields.html" onclick="closeNav()">코칭 분야</a>
-  </details>
-
-  <details class="mob-accordion" data-key="column">
-    <summary class="mob-sec-title">자료<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="columns.html" onclick="closeNav()">칼럼</a>
-    <a class="mob-sub-link" href="company_media.html" onclick="closeNav()">미디어</a>
-    <a class="mob-sub-link" href="company_books.html" onclick="closeNav()">저서</a>
-  </details>
-
-  <details class="mob-accordion" data-key="avatar">
-    <summary class="mob-sec-title">아봐타®<span class="mob-arrow">›</span></summary>
-    <a class="mob-sub-link" href="avatar_intro.html" onclick="closeNav()">아봐타®란</a>
-    <a class="mob-sub-link" href="avatar_courses.html" onclick="closeNav()">아봐타® 코스</a>
-    <a class="mob-sub-link" href="avatar_schedule.html" onclick="closeNav()">아봐타® 코스일정</a>
-    <a class="mob-sub-link" href="avatar_faq.html" onclick="closeNav()">FAQ</a>
-    <a class="mob-sub-link" href="avatar_books.html" onclick="closeNav()">아봐타® 도서</a>
-  </details>
-
-  <a class="mob-sec-title mob-direct" href="contact.html" onclick="closeNav()">문의하기</a>
-
-  <button class="nav-overlay-close" onclick="closeNav()">✕ &nbsp; CLOSE</button>
-
+<div class="cm-menu" id="cmMenu">
+  <button type="button" class="cm-top" aria-expanded="false">회사 소개<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="company_ceo.html">CEO Message</a>
+    <a href="company_philosophy.html">회사 철학</a>
+    <a href="company_brand.html">브랜드 스토리</a>
+    <a href="company_vision.html">비전 &amp; 미션</a>
+  </div>
+  <button type="button" class="cm-top" aria-expanded="false">비즈니스 코칭<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="business_intro.html">비즈니스 코칭이란</a>
+    <a href="business_fields.html">코칭 분야</a>
+  </div>
+  <button type="button" class="cm-top" aria-expanded="false">라이프 코칭<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="life_intro.html">라이프 코칭이란</a>
+    <a href="life_fields.html">코칭 분야</a>
+  </div>
+  <a class="cm-top" href="jc.html">잡 크래프팅</a>
+  <button type="button" class="cm-top" aria-expanded="false">자료<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="columns.html">칼럼</a>
+    <a href="company_media.html">미디어</a>
+    <a href="company_books.html">저서</a>
+  </div>
+  <button type="button" class="cm-top" aria-expanded="false">아봐타®<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="avatar_intro.html">아봐타®란</a>
+    <a href="avatar_courses.html">아봐타® 코스</a>
+    <a href="avatar_schedule.html">아봐타® 코스일정</a>
+    <a href="avatar_faq.html">FAQ</a>
+    <a href="avatar_books.html">아봐타® 도서</a>
+  </div>
+  <a class="cm-top" href="contact.html">문의하기</a>
 </div>
+<script>
+(function(){
+  var b=document.body, btn=document.getElementById('cmBtn'), menu=document.getElementById('cmMenu');
+  function set(open){
+    b.classList.toggle('cm-open',open);
+    btn.setAttribute('aria-expanded',open?'true':'false');
+    btn.setAttribute('aria-label',open?'메뉴 닫기':'메뉴 열기');
+    if(open) menu.scrollTop=0;
+  }
+  btn.addEventListener('click',function(){ set(!b.classList.contains('cm-open')); });
+  var tops=menu.querySelectorAll('button.cm-top');
+  tops.forEach(function(t){
+    t.addEventListener('click',function(){
+      var was=t.getAttribute('aria-expanded')==='true';
+      tops.forEach(function(o){ o.setAttribute('aria-expanded','false'); o.nextElementSibling.classList.remove('show'); });
+      if(!was){ t.setAttribute('aria-expanded','true'); t.nextElementSibling.classList.add('show'); }
+    });
+  });
+  menu.addEventListener('click',function(e){ if(e.target.closest('a')) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') set(false); });
+  /* 뒤로가기로 돌아왔을 때 메뉴 상태 초기화 */
+  window.addEventListener('pageshow',function(e){ if(e.persisted){ set(false); b.style.overflow=''; } });
+})();
+</script>
+
+<!-- ── 모바일 오버레이 메뉴 ── -->
+
 
 
 
@@ -1180,7 +1188,7 @@ window.addEventListener('popstate', function(e){
 /* mobToggle: radio 방식으로 대체 */
 </script>
 
-<section id="jc-coaching" style="background:var(--cream);">
+<section class="cm-first" id="jc-coaching" style="background:var(--cream);">
   <div class="section-inner" style="padding-top:148px;">
     <div class="section-tag">Coaching Programs</div>
     <h2 class="section-title">잡 크래프팅 코칭 프로그램</h2>
@@ -1301,13 +1309,43 @@ window.addEventListener('popstate', function(e){
 </footer>
 
 
+<style id="cm-style">
+/* ===== 휴대폰 공통 메뉴 (모든 페이지 동일) ===== */
+.cm-btn, .cm-menu { display:none; }
+@media (max-width:1080px) {
+  html body nav { position:fixed !important; top:0 !important; left:0 !important; right:0 !important; width:auto !important; min-width:0 !important; height:56px !important; padding:0 8px 0 16px !important; display:flex !important; justify-content:space-between !important; align-items:center !important; z-index:10002 !important; }
+  html body nav .nav-menu, html body nav .nav-cta { display:none !important; }
+  html body nav .nav-logo img { height:38px !important; width:auto !important; }
+  .cm-btn { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:6px; flex:none; width:48px; height:48px; margin-left:auto; padding:0; background:none; border:none; cursor:pointer; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+  .cm-btn span { display:block; width:24px; height:2px; background:#C9A870; border-radius:1px; transition:transform .25s, opacity .2s; }
+  body.cm-open .cm-btn span:nth-child(1) { transform:translateY(8px) rotate(45deg); }
+  body.cm-open .cm-btn span:nth-child(2) { opacity:0; }
+  body.cm-open .cm-btn span:nth-child(3) { transform:translateY(-8px) rotate(-45deg); }
+  body.cm-open { overflow:hidden; }
+  body.cm-open #topBtn { display:none !important; }
+  body.cm-open .cm-menu { display:block; position:fixed; top:56px; left:0; right:0; bottom:0; z-index:10001; background:#0F2018; overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain; padding:8px 0 48px; }
+  .cm-top { display:flex; justify-content:space-between; align-items:center; box-sizing:border-box; width:100%; min-height:56px; padding:0 24px; background:none; border:none; border-bottom:1px solid rgba(184,147,90,0.22); color:#EAE0D0; font-family:'Noto Sans KR',sans-serif; font-size:16px; font-weight:500; letter-spacing:.5px; text-align:left; text-decoration:none; cursor:pointer; -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+  .cm-top:active, .cm-sub a:active { background:rgba(184,147,90,0.12); }
+  .cm-arrow { width:9px; height:9px; border-right:2px solid #C9A870; border-bottom:2px solid #C9A870; transform:translateY(-2px) rotate(45deg); transition:transform .2s; }
+  .cm-top[aria-expanded="true"] { color:#C9A870; }
+  .cm-top[aria-expanded="true"] .cm-arrow { transform:translateY(2px) rotate(-135deg); }
+  .cm-sub { display:none; background:rgba(0,0,0,0.25); padding:6px 0; }
+  .cm-sub.show { display:block; }
+  .cm-sub a { display:flex; align-items:center; min-height:48px; padding:0 24px 0 40px; color:#D8CDBB; font-family:'Noto Sans KR',sans-serif; font-size:15px; text-decoration:none; }
+  .cm-menu a[aria-current="page"] { color:#C9A870; font-weight:700; }
+  /* 제목이 상단 메뉴에 가려지지 않도록 */
+  html body .cm-first { padding-top:0 !important; }
+  html body .cm-first > .section-inner { padding-top:104px !important; }
+}
+@media (max-width:768px) {
+  html body footer .footer-links { flex-wrap:wrap !important; }
+  html body footer .footer-links a { white-space:nowrap !important; }
+  /* 두세 칸으로 좁게 나뉘던 내용을 한 줄로 */
+  html body section [style*="grid-template-columns"], html body section .jc-featured, html body section .avatar-grid, html body section .vm-grid, html body section .contact-grid { grid-template-columns:1fr !important; }
+}
+</style>
 </body>
 <!-- ── 모바일 고정 버튼 ── -->
-<button id="fixedMenuBtn" aria-label="메뉴열기">
-  <span class="bar"></span>
-  <span class="bar"></span>
-  <span class="bar"></span>
-</button>
 
 <button id="topBtn" aria-label="맨 위로">
   <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
