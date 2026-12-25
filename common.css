@@ -39,3 +39,4 @@ html body footer.cc-footer .cc-foot-logo img { display:block !important; height:
   html body section.cm-first.cc-gap { padding-top:24px !important; }
 }
 @media (max-width:768px) { html body #hero { padding-top:96px !important; } }
+.cc-foot-copy strong { font-size:15px; font-weight:700; color:#EAE0D0; }
