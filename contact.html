@@ -789,24 +789,29 @@ function closeNav(){var ov=document.getElementById('navOverlay');var btn=documen
           </div>
         </div>
       </div>
-      <div class="contact-form">
+      <form class="contact-form" id="contactForm">
+        <input type="hidden" name="access_key" value="6feefb32-c621-44c9-80c3-760e5850bd14">
+        <input type="hidden" name="subject" id="formSubject" value="[크래프트 코칭] 상담 문의">
+        <input type="hidden" name="from_name" value="Craft Coaching 홈페이지">
+        <input type="checkbox" name="botcheck" style="display:none">
+
         <div class="form-row">
           <div class="form-group">
-            <label class="form-label">성함</label>
-            <input class="form-input" type="text" placeholder="이름을 입력해주세요">
+            <label class="form-label" for="cf-name">성함</label>
+            <input class="form-input" type="text" name="name" id="cf-name" placeholder="이름을 입력해주세요" required>
           </div>
           <div class="form-group">
-            <label class="form-label">연락처</label>
-            <input class="form-input" type="tel" placeholder="010-0000-0000">
+            <label class="form-label" for="cf-tel">연락처</label>
+            <input class="form-input" type="tel" name="phone" id="cf-tel" placeholder="010-0000-0000">
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">이메일</label>
-          <input class="form-input" type="email" placeholder="이메일 주소">
+          <label class="form-label" for="cf-email">이메일</label>
+          <input class="form-input" type="email" name="email" id="cf-email" placeholder="이메일 주소" required>
         </div>
         <div class="form-group">
-          <label class="form-label">관심 코칭 분야</label>
-          <select class="form-select">
+          <label class="form-label" for="serviceType">관심 코칭 분야</label>
+          <select class="form-select" name="service_type" id="serviceType">
             <option value="">선택해주세요</option>
             <option>라이프 코칭 — 자기계발</option>
             <option>라이프 코칭 — 커리어 전환</option>
@@ -821,11 +826,36 @@ function closeNav(){var ov=document.getElementById('navOverlay');var btn=documen
           </select>
         </div>
         <div class="form-group">
-          <label class="form-label">문의 내용</label>
-          <textarea class="form-textarea" placeholder="궁금한 점이나 현재 상황을 자유롭게 적어주세요."></textarea>
+          <label class="form-label" for="cf-msg">문의 내용</label>
+          <textarea class="form-textarea" name="message" id="cf-msg" required placeholder="궁금한 점이나 현재 상황을 자유롭게 적어주세요."></textarea>
         </div>
-        <button class="form-submit">문의 보내기</button>
-      </div>
+        <button class="form-submit" type="submit" id="submitBtn">문의 보내기</button>
+
+        <!-- 전송 결과 메시지 -->
+        <div id="formResult" role="status" aria-live="polite" style="display:none; margin-top:16px; padding:16px; border-radius:4px; font-size:14px; text-align:center;"></div>
+      </form>
+      <script>
+      /* Web3Forms 이메일 전송 */
+      document.getElementById('contactForm').addEventListener('submit', async function(e){
+        e.preventDefault();
+        var btn=document.getElementById('submitBtn'), result=document.getElementById('formResult'), select=document.getElementById('serviceType');
+        var base='display:block;margin-top:16px;padding:16px;border-radius:4px;font-size:14px;line-height:1.8;text-align:center;';
+        document.getElementById('formSubject').value='[크래프트 코칭] 상담 문의'+(select.value?' — '+select.value:'');
+        btn.disabled=true; btn.textContent='전송 중...'; result.style.display='none';
+        try{
+          var res=await fetch('https://api.web3forms.com/submit',{method:'POST',body:new FormData(this)});
+          var data=await res.json();
+          if(!data.success) throw new Error();
+          result.style.cssText=base+'background:rgba(27,58,42,0.08);border:1px solid var(--gold);color:var(--green);';
+          result.textContent='✓ 문의가 전송되었습니다. 빠른 시일 내에 연락드리겠습니다.';
+          this.reset();
+        }catch(err){
+          result.style.cssText=base+'background:rgba(180,40,40,0.06);border:1px solid rgba(180,40,40,0.4);color:#a32626;';
+          result.textContent='전송되지 않았습니다. 잠시 후 다시 시도하시거나 전화, 이메일, 카카오 채널로 연락해 주세요.';
+        }
+        btn.disabled=false; btn.textContent='문의 보내기';
+      });
+      </script>
     </div>
   </div>
 </section>
