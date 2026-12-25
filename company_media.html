@@ -493,6 +493,10 @@ footer {
 }
 .media-card-title { font-size:14px; color:var(--text); line-height:1.6; margin-bottom:8px; }
 .media-card-date { font-size:11px; color:var(--text-lt); }
+.media-thumb { display:block; flex:none; width:240px; max-width:100%; aspect-ratio:16/9; overflow:hidden; background:#e6e0d4; }
+.media-thumb img { display:block; width:100%; height:100%; object-fit:cover; object-position:50% 15%; transition:transform .3s; }
+.media-thumb:hover img { transform:scale(1.04); }
+@media (max-width:768px) { .media-thumb { width:100%; } .media-tv-row { flex-wrap:wrap; } .media-tv-row > div { width:100% !important; } }
 .book-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:40px; }
 .book-card {
   background:var(--dark); padding:32px; position:relative;
@@ -858,14 +862,31 @@ function closeNav(){
       <div class="section-tag">Media</div>
       <h3 class="section-title" style="font-size:28px;">미디어</h3>
 
-      <!-- 인터뷰 -->
+      <!-- 기사 -->
       <div style="margin-bottom:40px;">
-        <h4 style="font-family:'Noto Sans KR',sans-serif;font-weight:700;font-size:18px;color:var(--green);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--gold);display:inline-block;">인터뷰</h4>
+        <h4 style="font-family:'Noto Sans KR',sans-serif;font-weight:700;font-size:18px;color:var(--green);margin-bottom:16px;padding-bottom:10px;border-bottom:2px solid var(--gold);display:inline-block;">기사</h4>
         <div class="media-grid" style="grid-template-columns:1fr;">
           <div class="media-card" style="display:flex;align-items:center;gap:20px;">
+            <a class="media-thumb" href="https://n.news.naver.com/article/417/0001168378?sid=102" target="_blank" rel="noopener"><img src="https://menu.sidae.com/cdn-cgi/image/fit=cover,f=auto,g=face,width=1086,height=674,dpr=1,quality=90/moneyweek/thumb/2026/12/18/05/2026121808241355696_1.jpg" alt="서울특별시장 표창 수상 기사 보기" loading="lazy"></a>
+            <div style="flex:1;min-width:0;">
+              <div class="media-card-type">News</div>
+              <div class="media-card-title" style="font-weight:700;"><span style="font-weight:400;">2026.12.18 —</span> 시대신문 — 이정숙 BPW 이사, 양성평등 공로 서울시장 표창 수상</div>
+            </div>
+            <div style="flex-shrink:0;">
+              <a href="https://n.news.naver.com/article/417/0001168378?sid=102"
+                 target="_blank"
+                 style="font-family:'Josefin Sans',sans-serif;font-size:10px;letter-spacing:1.5px;
+                        color:var(--gold);border:0.5px solid rgba(27,58,42,0.25);
+                        padding:6px 14px;text-decoration:none;display:inline-block;white-space:nowrap;">
+                기사 보기 →
+              </a>
+            </div>
+          </div>
+          <div class="media-card" style="display:flex;align-items:center;gap:20px;">
+            <a class="media-thumb" href="https://www.lecturernews.com/news/articleView.html?idxno=191204" target="_blank" rel="noopener"><img src="https://cdn.lecturernews.com/news/photo/202511/191204_454456_52.jpg" alt="한국강사신문 인터뷰 기사 보기" loading="lazy"></a>
             <div style="flex:1;min-width:0;">
               <div class="media-card-type">Interview</div>
-              <div class="media-card-title" style="font-weight:700;">한국강사신문 — 잡 크래프팅 전문 코치 이정숙 인터뷰</div>
+              <div class="media-card-title" style="font-weight:700;"><span style="font-weight:400;">2025.11.21 —</span> 한국강사신문 — 잡 크래프팅 전문 코치 이정숙 인터뷰</div>
             </div>
             <div style="flex-shrink:0;">
               <a href="https://www.lecturernews.com/news/articleView.html?idxno=191204"
@@ -891,7 +912,8 @@ function closeNav(){
             <div style="font-family:'Noto Sans KR',sans-serif;font-size:20px;font-weight:700;color:#EAE0D0;">TV 방송</div>
           </div>
           <div style="flex:1;min-width:0;">
-          <div style="display:flex;align-items:center;padding:6px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+          <div class="media-tv-row" style="display:flex;align-items:center;gap:20px;padding:6px 0;border-bottom:0.5px solid rgba(184,147,90,0.1);">
+            <a class="media-thumb" href="https://www.youtube.com/watch?v=8mrsWRKmMbE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/8mrsWRKmMbE/maxresdefault.jpg" alt="JTBC 장르가머니 돈선체크 영상 보기" loading="lazy"></a>
             <div style="width:50%;font-size:12px;color:#EAE0D0;padding-right:12px;">2026.10.16 — <strong>JTBC 장르가머니 돈선체크</strong></div>
             <a href="https://www.youtube.com/watch?v=8mrsWRKmMbE" target="_blank"
                style="display:inline-flex;align-items:center;gap:6px;background:#CC0000;color:#fff;font-size:11px;font-weight:600;padding:5px 14px;border-radius:4px;text-decoration:none;flex-shrink:0;">
