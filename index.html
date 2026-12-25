@@ -755,7 +755,7 @@ a.mob-item-link { display:block; text-decoration:none; color:#EAE0D0; text-align
 <style id="home-style">
 /* 첫 화면 전용 */
 @media (min-width:1081px) { html body #hero { min-height:max(620px, calc(100vh - 104px)) !important; padding:112px 48px 48px !important; } }
-#hero .hero-tag { font-family:'Noto Sans KR',sans-serif !important; font-size:16px !important; font-weight:500 !important; letter-spacing:2px !important; }
+#hero .hero-tag { font-family:'Noto Sans KR',sans-serif !important; margin-bottom:36px !important; font-size:22px !important; font-weight:700 !important; letter-spacing:.5px !important; }
 .hm-in { max-width:1104px; margin:0 auto; }
 .hm-news, .hm-fields, .hm-cta { font-family:'Noto Sans KR',sans-serif; word-break:keep-all; }
 .hm-news a, .hm-fields a, .hm-btn { text-decoration:none; }
@@ -786,6 +786,7 @@ a.mob-item-link { display:block; text-decoration:none; color:#EAE0D0; text-align
 @media (max-width:900px) { html body #hero { padding-top:96px !important; } #hero .hero-tag { justify-content:center; } #hero .hero-tag::after { content:""; width:32px; height:.5px; background:var(--gold); } #hero .hero-desc { margin-left:auto; margin-right:auto; } }
 @media (max-width:1080px) { .hm-grid { grid-template-columns:repeat(2,1fr); } }
 @media (max-width:600px) {
+  #hero .hero-tag { margin-bottom:26px !important; }
   .hm-news { padding:24px 20px; } .hm-news-row { grid-template-columns:1fr; } .hm-news h2 { font-size:18px; } .hm-news a, .hm-plain { gap:8px; padding:7px 0; font-size:14px; } .hm-go { font-size:16px; line-height:1; } .hm-go span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } .hm-date { width:70px; font-size:13px; } .hm-kind { font-size:13px; }
   .hm-grid { grid-template-columns:1fr; gap:14px; }
   .hm-fields { padding:52px 20px 56px; } .hm-fields h2 { margin-bottom:22px; font-size:24px; }
