@@ -469,6 +469,11 @@ section { scroll-margin-top: 72px; }
   border:none; cursor:pointer; transition:all 0.25s; align-self:flex-start;
 }
 .form-submit:hover { background:var(--green-lt); }
+.cf-privacy { border:1px solid rgba(27,58,42,0.18); background:#fff; padding:18px 20px; font-size:13px; line-height:1.8; color:var(--text); word-break:keep-all; }
+.cf-privacy ul { margin:8px 0; padding-left:18px; }
+.cf-privacy p { margin:0; }
+.cf-agree { display:flex; align-items:center; gap:10px; margin-top:12px; padding:6px 0; font-size:14px; font-weight:700; cursor:pointer; }
+.cf-agree input { width:20px; height:20px; flex:none; accent-color:var(--green); cursor:pointer; }
 
 /* ── Footer ── */
 footer {
@@ -829,12 +834,27 @@ function closeNav(){var ov=document.getElementById('navOverlay');var btn=documen
           <label class="form-label" for="cf-msg">문의 내용</label>
           <textarea class="form-textarea" name="message" id="cf-msg" required placeholder="궁금한 점이나 현재 상황을 자유롭게 적어주세요."></textarea>
         </div>
+        <!-- 개인정보 수집·이용 동의 -->
+        <div class="cf-privacy">
+          <strong>개인정보 수집·이용 안내</strong>
+          <ul>
+            <li><b>수집 항목:</b> 성함, 이메일, 문의 내용, 연락처(선택), 관심 코칭 분야(선택)</li>
+            <li><b>이용 목적:</b> 문의 확인과 답변, 상담 안내</li>
+            <li><b>보관 기간:</b> 문의하신 날부터 최대 3년 보관 후 삭제하며, 요청하시면 바로 삭제합니다.</li>
+            <li><b>전송 서비스:</b> 문의를 보내면 입력하신 내용이 해외 메일 전송 서비스(Web3Forms, 인도)로 전송되어 저장된 뒤 이메일로 전달됩니다.</li>
+          </ul>
+          <p>동의하지 않으셔도 되며, 이 경우 전화나 카카오 채널로 문의해 주세요.</p>
+          <label class="cf-agree" for="cf-agree"><input type="checkbox" id="cf-agree" name="개인정보 동의" value="동의함" required> 위 내용에 동의합니다. (필수)</label>
+        </div>
         <button class="form-submit" type="submit" id="submitBtn">문의 보내기</button>
 
         <!-- 전송 결과 메시지 -->
         <div id="formResult" role="status" aria-live="polite" style="display:none; margin-top:16px; padding:16px; border-radius:4px; font-size:14px; text-align:center;"></div>
       </form>
       <script>
+      (function(){ var a=document.getElementById('cf-agree');
+        a.addEventListener('invalid',function(){ a.setCustomValidity('개인정보 수집·이용에 동의해 주세요.'); });
+        a.addEventListener('change',function(){ a.setCustomValidity(''); }); })();
       /* Web3Forms 이메일 전송 */
       document.getElementById('contactForm').addEventListener('submit', async function(e){
         e.preventDefault();
