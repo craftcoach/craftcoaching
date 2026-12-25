@@ -962,62 +962,63 @@ a.mob-sec-title.mob-direct:active { color:#C9A870; }
   .nav-cta { display:none; }
 }
 </style>
+<link rel="stylesheet" href="common.css">
 </head>
 <body>
 
 <!-- ── NAVIGATION ── -->
-<nav>
+<nav class="cc-nav">
   <a class="nav-logo" href="index.html">
-    <img src="images/logo.png" alt="Craft Coaching" style="height:50px;width:auto;display:block;"/>
+    <img src="images/logo.png" alt="Craft Coaching 첫 화면으로" style="height:60px;width:auto;display:block;"/>
   </a>
   <ul class="nav-menu">
     <li>
-      <span class="nav-sec-label">회사 소개</span>
+      <span class="nav-sec-label" tabindex="0">회사 소개</span>
       <div class="dropdown">
         <a href="company_ceo.html">CEO Message</a>
         <a href="company_philosophy.html">회사 철학</a>
         <a href="company_brand.html">브랜드 스토리</a>
         <a href="company_vision.html">비전 &amp; 미션</a>
-        <a href="company_media.html">미디어</a>
-        <a href="company_books.html">저서</a>
       </div>
     </li>
     <li>
-      <span class="nav-sec-label">비즈니스 코칭</span>
+      <span class="nav-sec-label" tabindex="0">비즈니스 코칭</span>
       <div class="dropdown">
         <a href="business_intro.html">비즈니스 코칭이란</a>
         <a href="business_fields.html">코칭 분야</a>
       </div>
     </li>
     <li>
-      <span class="nav-sec-label">라이프 코칭</span>
+      <span class="nav-sec-label" tabindex="0">라이프 코칭</span>
       <div class="dropdown">
         <a href="life_intro.html">라이프 코칭이란</a>
         <a href="life_fields.html">코칭 분야</a>
       </div>
     </li>
     <li>
-      <span class="nav-sec-label">잡 크래프팅</span>
+      <span class="nav-sec-label" tabindex="0">잡 크래프팅</span>
       <div class="dropdown">
         <a href="jc_intro.html">잡 크래프팅이란</a>
+        <a href="jc.html">잡 크래프팅 코칭</a>
         <a href="jc_coaching.html">코칭 프로그램</a>
-        <a href="jc_book.html">저서</a>
       </div>
     </li>
     <li>
-      <span class="nav-sec-label">아봐타®</span>
+      <span class="nav-sec-label on" tabindex="0">자료</span>
+      <div class="dropdown">
+        <a href="columns.html">칼럼</a>
+        <a href="company_media.html">미디어</a>
+        <a href="company_books.html">저서</a>
+      </div>
+    </li>
+    <li>
+      <span class="nav-sec-label" tabindex="0">아봐타®</span>
       <div class="dropdown">
         <a href="avatar_intro.html">아봐타®란</a>
         <a href="avatar_courses.html">아봐타® 코스</a>
         <a href="avatar_schedule.html">아봐타® 코스일정</a>
         <a href="avatar_faq.html">FAQ</a>
         <a href="avatar_books.html">아봐타® 도서</a>
-      </div>
-    </li>
-    <li>
-      <span class="nav-sec-label">자료</span>
-      <div class="dropdown">
-        <a href="columns.html">칼럼</a>
       </div>
     </li>
   </ul>
@@ -1042,7 +1043,12 @@ a.mob-sec-title.mob-direct:active { color:#C9A870; }
     <a href="life_intro.html">라이프 코칭이란</a>
     <a href="life_fields.html">코칭 분야</a>
   </div>
-  <a class="cm-top" href="jc.html">잡 크래프팅</a>
+  <button type="button" class="cm-top" aria-expanded="false">잡 크래프팅<span class="cm-arrow"></span></button>
+  <div class="cm-sub">
+    <a href="jc_intro.html">잡 크래프팅이란</a>
+    <a href="jc.html">잡 크래프팅 코칭</a>
+    <a href="jc_coaching.html">코칭 프로그램</a>
+  </div>
   <button type="button" class="cm-top" aria-expanded="false">자료<span class="cm-arrow"></span></button>
   <div class="cm-sub">
     <a href="columns.html">칼럼</a>
@@ -1263,15 +1269,26 @@ window.addEventListener('popstate', function(e){
 
 
 
-<footer>
-  <div style="cursor:default;">
-    <img src="images/logo.png" alt="Craft Coaching" style="height:36px;width:auto;display:block;opacity:0.7;"/>
-  </div>
+<footer class="cc-footer">
+  <div class="cc-foot-in">
+    <a class="cc-foot-logo" href="index.html"><img src="images/logo.png" alt="Craft Coaching 첫 화면으로"/></a>
+    <div class="cc-foot-contact">
+      <a href="tel:010-7301-3515"><b>전화</b>010-7301-3515</a>
+      <a href="mailto:craftway.coach@gmail.com"><b>이메일</b>craftway.coach@gmail.com</a>
+      <a href="https://pf.kakao.com/_xgXUCX" target="_blank" rel="noopener"><b>카카오</b>채널 바로가기</a>
     </div>
   </div>
-  <div class="footer-info">
-    © 2026 Craft Coaching. All rights reserved.<br>
-    대표 이정숙 · KPC 인증프로코치 · 아봐타® 마스터
+  <div class="cc-foot-bot">
+    <div class="cc-foot-menu">
+      <a href="company_ceo.html">회사 소개</a>
+      <a href="business_intro.html">비즈니스 코칭</a>
+      <a href="life_intro.html">라이프 코칭</a>
+      <a href="jc.html">잡 크래프팅</a>
+      <a href="columns.html">자료</a>
+      <a href="avatar_intro.html">아봐타®</a>
+      <a href="contact.html">문의하기</a>
+    </div>
+    <div class="cc-foot-copy">대표 이정숙 · KPC 인증프로코치 · 아봐타® 마스터<br>© 2026 Craft Coaching. All rights reserved.</div>
   </div>
 </footer>
 
