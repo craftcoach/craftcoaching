@@ -762,10 +762,11 @@ a.mob-item-link { display:block; text-decoration:none; color:#EAE0D0; text-align
 .hm-news-row { display:grid; grid-template-columns:180px 1fr; gap:8px 32px; }
 .hm-news h2 { margin:0; padding-top:5px; font-size:20px; font-weight:700; line-height:1.5; color:#C9A870; }
 .hm-news ul { list-style:none; margin:0; padding:0; }
-.hm-news a { display:inline-flex; align-items:baseline; gap:14px; padding:6px 0; color:#EAE0D0; font-size:15px; line-height:1.6; }
+.hm-news a, .hm-plain { display:inline-flex; align-items:baseline; gap:14px; padding:6px 0; color:#EAE0D0; font-size:15px; line-height:1.6; }
 .hm-date { flex:none; width:78px; font-size:14px; color:#A9A08F; }
 .hm-kind { flex:none; font-size:14px; color:#C9A870; }
 .hm-news strong { font-weight:400; }
+.hm-go { flex:none; font-size:13px; color:#C9A870; }
 .hm-news a:hover strong, .hm-news a:focus-visible strong { color:#C9A870; text-decoration:underline; text-underline-offset:4px; }
 .hm-fields { background:#F5F0E8; padding:80px 32px 88px; }
 .hm-fields h2 { margin:0 0 32px; font-size:30px; font-weight:700; color:#1B3A2A; }
@@ -784,7 +785,7 @@ a.mob-item-link { display:block; text-decoration:none; color:#EAE0D0; text-align
 @media (max-width:900px) { html body #hero { padding-top:96px !important; } #hero .hero-tag { justify-content:center; } #hero .hero-tag::after { content:""; width:32px; height:.5px; background:var(--gold); } #hero .hero-desc { margin-left:auto; margin-right:auto; } }
 @media (max-width:1080px) { .hm-grid { grid-template-columns:repeat(2,1fr); } }
 @media (max-width:600px) {
-  .hm-news { padding:24px 20px; } .hm-news-row { grid-template-columns:1fr; } .hm-news h2 { font-size:18px; } .hm-news a { gap:10px; padding:7px 0; font-size:14px; } .hm-date { width:70px; font-size:13px; } .hm-kind { font-size:13px; }
+  .hm-news { padding:24px 20px; } .hm-news-row { grid-template-columns:1fr; } .hm-news h2 { font-size:18px; } .hm-news a, .hm-plain { gap:8px; padding:7px 0; font-size:14px; } .hm-go { font-size:16px; line-height:1; } .hm-go span { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); } .hm-date { width:70px; font-size:13px; } .hm-kind { font-size:13px; }
   .hm-grid { grid-template-columns:1fr; gap:14px; }
   .hm-fields { padding:52px 20px 56px; } .hm-fields h2 { margin-bottom:22px; font-size:24px; }
   .hm-cta { padding:56px 20px; } .hm-cta h2 { font-size:22px; }
@@ -982,10 +983,10 @@ function closeNav(){
     <h2 id="hm-news-t">최근 소식</h2>
     <!-- 새 소식은 맨 위에 한 줄씩 추가 -->
     <ul>
-      <li><a href="https://n.news.naver.com/article/417/0001168378?sid=102" target="_blank" rel="noopener"><span class="hm-date">2026.12</span><span class="hm-kind">수상</span><strong>서울특별시장 표창</strong></a></li>
-      <li><a href="company_ceo.html"><span class="hm-date">2026.12</span><span class="hm-kind">수상</span><strong>한국코치협회 감사장</strong></a></li>
-      <li><a href="https://www.youtube.com/watch?v=8mrsWRKmMbE" target="_blank" rel="noopener"><span class="hm-date">2026.10</span><span class="hm-kind">방송</span><strong>JTBC 장르가머니 ‘돈선체크’ 출연</strong></a></li>
-      <li><a href="company_ceo.html#activity"><span class="hm-date">2026.08–10</span><span class="hm-kind">코칭</span><strong>한국폴리텍대학 강서캠퍼스 멘토코치</strong></a></li>
+      <li><a href="https://n.news.naver.com/article/417/0001168378?sid=102" target="_blank" rel="noopener"><span class="hm-date">2026.12</span><span class="hm-kind">수상</span><strong>서울특별시장 표창</strong><span class="hm-go"><span>기사 보기 </span>→</span></a></li>
+      <li><span class="hm-plain"><span class="hm-date">2026.12</span><span class="hm-kind">수상</span><strong>한국코치협회 감사장</strong></span></li>
+      <li><a href="https://www.youtube.com/watch?v=8mrsWRKmMbE" target="_blank" rel="noopener"><span class="hm-date">2026.10</span><span class="hm-kind">방송</span><strong>JTBC 장르가머니 ‘돈선체크’ 출연</strong><span class="hm-go"><span>영상 보기 </span>→</span></a></li>
+      <li><span class="hm-plain"><span class="hm-date">2026.08~10</span><span class="hm-kind">코칭</span><strong>한국폴리텍대학 강서캠퍼스 멘토코치</strong></span></li>
     </ul>
   </div>
 </section>
